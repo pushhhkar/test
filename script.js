@@ -1,4 +1,4 @@
-cncel.log("Operation cancelled");
+console.log("Operation cancelled");
 ram ji
 
 canli()
