@@ -42,6 +42,7 @@ int binarySearch(const std::vector<int>& arr, int target) {
 int main() {
     // CodePulse webhook test
     // Verify CodePulse webhook review
+    // Additional CodePulse sync trigger comment
     std::cout << "Factorial of 5: " << factorial(5) << std::endl;
 
     std::cout << "Prime numbers up to 20: ";
