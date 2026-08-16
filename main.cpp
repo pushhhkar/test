@@ -57,13 +57,14 @@ int main() {
     std::vector<int> medianVals = {3, 1, 4, 2};
     std::cout << "Median of [3,1,4,2]: " << median(medianVals) << std::endl;
 
+    // Tiny wording update for this review.
     std::vector<int> sorted = {1, 3, 5, 7, 9, 11, 13, 15};
     int idx = binarySearch(sorted, 7);
-    std::cout << "Binary search for 7: found at index " << idx << std::endl;
+    std::cout << "Binary search for 7 found at index " << idx << std::endl;
 
     std::vector<int> unsorted = {8, 2, 5, 1, 9};
     int idxUnsorted = binarySearch(unsorted, 5);
-    std::cout << "Binary search for 5 in unsorted list: " << idxUnsorted << std::endl;
+    std::cout << "Binary search for 5 in the unsorted list: " << idxUnsorted << std::endl;
 
     return 0;
 }
