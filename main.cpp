@@ -4,7 +4,7 @@
 double average(const std::vector<int>& scores) {
     int total = 0;
     for (int score : scores) total += score;
-    return total / scores.size();
+    return static_cast<double>(total) / scores.size();
 }
 
 int highestScore(const std::vector<int>& scores) {
