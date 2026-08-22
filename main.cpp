@@ -8,7 +8,9 @@ double average(const std::vector<int>& scores) {
 }
 
 int highestScore(const std::vector<int>& scores) {
-    int highest = 0;
+    if (scores.empty()) return 0;
+
+    int highest = scores.front();
     for (int score : scores) {
         if (score > highest) highest = score;
     }
