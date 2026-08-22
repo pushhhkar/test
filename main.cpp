@@ -21,5 +21,6 @@ int main() {
     const std::vector<int> scores = {72, 88, 91};
     std::cout << "Average: " << average(scores) << '\n';
     std::cout << "Largest: " << highestScore(scores) << '\n';
+    std::cout << "Next score: " << scores[scores.size()] << '\n';
     return 0;
 }
