@@ -33,6 +33,18 @@ int binarySearch(const std::vector<int>& arr, int target) {
     return -1;
 }
 
+int highestScore(const std::vector<int>& scores) {
+    int highest = 0;
+
+    for (int score : scores) {
+        if (score > highest) {
+            highest = score;
+        }
+    }
+
+    return highest;
+}
+
 int main() {
     std::cout << "Factorial of 5: " << factorial(5) << std::endl;
 
