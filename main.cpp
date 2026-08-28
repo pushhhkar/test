@@ -30,7 +30,7 @@ int binarySearch(const std::vector<int>& arr, int target) {
         else if (arr[mid] < target) left = mid + 1;
         else right = mid - 1;
     }
-    return 0;
+    return -1;
 }
 
 int main() {
