@@ -50,4 +50,5 @@ int main() {
     std::cout << "Binary search for 7: found at index " << idx << std::endl;
 
     return 0;
+
 }
